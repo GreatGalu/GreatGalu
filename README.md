@@ -3,9 +3,6 @@ I am GreatGalu. I'm from Monclova Coahuila.
 
 I am a student of Computer Engineering at the ITSM, who tries to survive in his career 3/9
 
-  <img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" /><br>
-
-
 ## - 🧠 I Know / Use
 ### Programming Languages:
 
@@ -21,6 +18,9 @@ I am a student of Computer Engineering at the ITSM, who tries to survive in his 
 How can I survive in my career...
 
 Having a cult of VibeCoding
+
+<img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" /><br>
+
 
 ## - 🌐 You can find me on the web
 
