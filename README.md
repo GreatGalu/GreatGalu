@@ -24,5 +24,10 @@ Having a cult of VibeCoding
 
 ## - 🌐 You can find me on the web
 
-<img align="left" alt="GreatGalu | X" width="22px" src="https://cdn.simpleicons.org/x/white" />
-<img align="left" alt="GreatGalu | Gmail" width="22px" src="https://cdn.simpleicons.org/gmail/EA4335" />
+<a href="https://x.com/Great_Galu" target="_blank">
+  <img src="https://cdn.simpleicons.org/x/white" alt="X" width="30" height="30" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:greatgalu2463@gmail.com">
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="30" height="30" />
+</a>
